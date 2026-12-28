@@ -23,10 +23,14 @@ Uji otomatis: biarkan server menyala, lalu `npm test` di terminal lain. Uji ini 
 3. Vercel: import repo, isi `DATABASE_URL`, `DB_SSL`, `JWT_ACCESS_SECRET`, `SUPABASE_URL`, `SUPABASE_SERVICE_KEY` (service role, rahasia), `SUPABASE_BUCKET`.
 
 ## Progres mingguan
-| Minggu | Fitur | Status |
+| Tanggal (2026) | Fitur | Status |
 |---|---|---|
+| 21-23 Desember | SRS, ERD, Use Case, backend, halaman uji | Selesai |
+| 24 Desember | Deploy Vercel dan Supabase | Selesai |
+| 25-28 Desember | Unggah bertahap ke GitHub | Selesai |
 
 ## Link
-- Vercel:
-- ERD:
-- Use Case:
+- Vercel: https://koperasiku-0196.vercel.app/
+- Swagger: https://koperasiku-0196.vercel.app/api-docs
+- ERD: https://drive.google.com/drive/folders/1TPLBz4fWhHeywfmrGwVsBSEEB0S6SdBP?usp=sharing
+- Use Case: https://drive.google.com/drive/folders/1TPLBz4fWhHeywfmrGwVsBSEEB0S6SdBP?usp=sharing
